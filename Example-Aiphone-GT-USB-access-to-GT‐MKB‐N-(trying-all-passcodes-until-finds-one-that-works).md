@@ -1,6 +1,6 @@
 Example of interface with the GT-MKB-N over USB.
 
-```
+```python
 import usb
 backend = usb.backend.libusb1.get_backend(find_library=lambda x: "C:\\Users\\xssfox\\Downloads\\libusb-1.0.29\\VS20\22\\MS64\\dll\\libusb-1.0.dll")
 usb_devices = usb.core.find(backend=backend, find_all=True)
